@@ -1,0 +1,1 @@
+# Shared assets\n\nStore reusable diagrams and original brand artwork here. Keep lesson-specific exports with the lesson.\n
