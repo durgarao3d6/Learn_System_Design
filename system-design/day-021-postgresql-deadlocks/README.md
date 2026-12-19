@@ -168,3 +168,13 @@ Use ascending order in both sessions and apply each transfer only after acquirin
 - [PostgreSQL PREPARE TRANSACTION](https://www.postgresql.org/docs/current/sql-prepare-transaction.html)
 
 Next: idempotent distributed workflows, durable outbox and reconciliation.
+
+## Downloads and creative drafts
+
+- [Day_021_OpenAI_PostgreSQL_Deadlocks.pdf](Day_021_OpenAI_PostgreSQL_Deadlocks.pdf)
+- [Exercises and answers](exercises.md) · [Interview practice](interview-questions.md) · [References](references.md)
+- [Tech with Krishna storyboard, hooks and scripts](instagram/README.md)
+- [Instagram_Drafts_Day_021.pdf](instagram/Instagram_Drafts_Day_021.pdf)
+- [Instagram_Carousel.pptx](instagram/Instagram_Carousel.pptx) · [Instagram_Carousel.zip](instagram/Instagram_Carousel.zip)
+
+Drafts for review only; no Instagram publishing. Carousel PNGs are 1080 × 1350, matching the nine-slide editable portrait deck. Artwork is consistent original series art; diagrams are editable slide elements.

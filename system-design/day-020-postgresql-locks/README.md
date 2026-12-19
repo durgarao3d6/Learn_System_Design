@@ -155,3 +155,13 @@ Before the timeout, run the monitoring query from a third session. Then COMMIT i
 - [PostgreSQL client timeouts](https://www.postgresql.org/docs/current/runtime-config-client.html)
 
 Next: a circular wait where neither transaction can proceed normally.
+
+## Downloads and creative drafts
+
+- [Day_020_OpenAI_PostgreSQL_Lock_contention.pdf](Day_020_OpenAI_PostgreSQL_Lock_contention.pdf)
+- [Exercises and answers](exercises.md) · [Interview practice](interview-questions.md) · [References](references.md)
+- [Tech with Krishna storyboard, hooks and scripts](instagram/README.md)
+- [Instagram_Drafts_Day_020.pdf](instagram/Instagram_Drafts_Day_020.pdf)
+- [Instagram_Carousel.pptx](instagram/Instagram_Carousel.pptx) · [Instagram_Carousel.zip](instagram/Instagram_Carousel.zip)
+
+Drafts for review only; no Instagram publishing. Carousel PNGs are 1080 × 1350, matching the nine-slide editable portrait deck. Artwork is consistent original series art; diagrams are editable slide elements.

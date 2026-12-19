@@ -40,4 +40,4 @@ Obtain the original transcripts for the six adapted days and any missing Day 016
 
 ## Catch-up: Days 019–021
 
-Fresh replacements created on 2026-12-19 with user approval. The original Days 019–020 were unavailable and the original Day 021 was truncated. These new lessons are not verbatim archives. Carousel and PDF exports will be added separately after validation.
+Fresh replacements created on 2026-12-19 with user approval. The original Days 019–020 were unavailable and the original Day 021 was truncated. These new lessons are not verbatim archives. Each replacement lesson now includes the study PDF, Markdown exercises/interview practice/references, and Arjun–Krishna carousel PPTX, nine matching PNGs in ZIP format, draft PDF, reel and Stories. These are new study materials, not original recovered responses.

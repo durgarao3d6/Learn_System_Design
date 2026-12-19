@@ -143,3 +143,13 @@ Session A: BEGIN; run SELECT for stock, then run the conditional UPDATE above wi
 - [PostgreSQL explicit locking](https://www.postgresql.org/docs/current/explicit-locking.html)
 
 Next: Why concurrent writes wait, and how long transactions create contention.
+
+## Downloads and creative drafts
+
+- [Day_019_OpenAI_PostgreSQL_Transaction_isolation.pdf](Day_019_OpenAI_PostgreSQL_Transaction_isolation.pdf)
+- [Exercises and answers](exercises.md) · [Interview practice](interview-questions.md) · [References](references.md)
+- [Tech with Krishna storyboard, hooks and scripts](instagram/README.md)
+- [Instagram_Drafts_Day_019.pdf](instagram/Instagram_Drafts_Day_019.pdf)
+- [Instagram_Carousel.pptx](instagram/Instagram_Carousel.pptx) · [Instagram_Carousel.zip](instagram/Instagram_Carousel.zip)
+
+Drafts for review only; no Instagram publishing. Carousel PNGs are 1080 × 1350, matching the nine-slide editable portrait deck. Artwork is consistent original series art; diagrams are editable slide elements.
