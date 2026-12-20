@@ -29,6 +29,7 @@ Read engineering case studies, trace requests through real systems and practice 
 | 019 | 2026-12-17 | [OpenAI — Transaction isolation and concurrent updates](system-design/day-019-postgresql-transactions/) | Fresh replacement lesson |
 | 020 | 2026-12-18 | [OpenAI — Locks, contention and queueing](system-design/day-020-postgresql-locks/) | Fresh replacement lesson |
 | 021 | 2026-12-19 | [PostgreSQL — Deadlocks and transaction coordination](system-design/day-021-postgresql-deadlocks/) | Fresh replacement lesson |
+| 022 | 2026-12-20 | [OpenAI — WAL and cascading replication](system-design/day-022-openai-replication/) | New lesson |
 
 ## Archive notes
 
