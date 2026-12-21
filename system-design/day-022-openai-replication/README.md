@@ -97,3 +97,14 @@ Reading checkpoint: explain why adding readers eventually burdens the writer, an
 - [PostgreSQL monitoring](https://www.postgresql.org/docs/current/monitoring-stats.html)
 
 Next: replica failover, fencing and recovery timelines.
+
+## Downloadable study and Tech with Krishna materials
+
+- [Study PDF](Day_022_OpenAI_PostgreSQL_WAL_and_cascading_replication.pdf)
+- [Instagram draft and production notes](instagram/README.md)
+- [Editable carousel](instagram/Instagram_Carousel.pptx)
+- [Nine 1080×1350 PNG slides](instagram/Instagram_Carousel.zip)
+- [Draft PDF](instagram/Instagram_Drafts_Day_022.pdf)
+- [Reel](instagram/reel-script.md) · [Stories](instagram/stories.md)
+
+New visual materials created as a catch-up on 2026-12-21. Fictional Arjun–Krishna teaching scenarios, not real company incidents. Drafts for review, not for automatic social publication.
