@@ -30,6 +30,7 @@ Read engineering case studies, trace requests through real systems and practice 
 | 020 | 2026-12-18 | [OpenAI — Locks, contention and queueing](system-design/day-020-postgresql-locks/) | Fresh replacement lesson |
 | 021 | 2026-12-19 | [PostgreSQL — Deadlocks and transaction coordination](system-design/day-021-postgresql-deadlocks/) | Fresh replacement lesson |
 | 022 | 2026-12-20 | [OpenAI — WAL and cascading replication](system-design/day-022-openai-replication/) | New lesson |
+| 023 | 2026-12-21 | [OpenAI — Failover, fencing and recovery](system-design/day-023-openai-failover/) | Recovery edition (Markdown) |
 
 ## Archive notes
 
@@ -40,3 +41,7 @@ Each lesson folder contains its Markdown guide. Any newly imported image assets 
 ## Catch-up: Days 019–021
 
 Fresh replacements created on 2026-12-19 with user approval. The original Days 019–020 were unavailable and the original Day 021 was truncated. These new lessons are not verbatim archives. Each replacement lesson now includes the study PDF, Markdown exercises/interview practice/references, and Arjun–Krishna carousel PPTX, nine matching PNGs in ZIP format, draft PDF, reel and Stories. These are new study materials, not original recovered responses.
+
+## Day 023 recovery
+
+Scheduled response available only in truncated form; the recovery edition is newly completed from the original source and the accessible opening. Day 022 and 023 binary exports are not yet archived.
