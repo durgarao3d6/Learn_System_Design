@@ -33,6 +33,7 @@
 | 021 | 2026-12-19 | [PostgreSQL — Deadlocks and transaction coordination](system-design/day-021-postgresql-deadlocks/) | Fresh replacement lesson |
 | 022 | 2026-12-20 | [OpenAI — WAL and cascading replication](system-design/day-022-openai-replication/) | New lesson + study/Instagram assets |
 | 023 | 2026-12-21 | [OpenAI — Failover, fencing and recovery](system-design/day-023-openai-failover/) | Recovery edition + study/Instagram assets |
+| 024 | 2026-12-22 | [OpenAI — Backpressure, retry storms and load shedding](system-design/day-024-openai-backpressure/) | Markdown lesson and drafts |
 
 Original attachment transcriptions preserve the recovered study-guide text, examples, exercises, reference links and figures (cropped as PNGs); headings and layout are adapted to Markdown. Chat-history adaptations preserve available concepts and examples but are not complete verbatim transcripts. Day 016 contains only its recoverable opening. No new PDFs or Instagram materials were imported. Existing Day 018 is unchanged. Dates for chat-only entries follow the lesson sequence.
 

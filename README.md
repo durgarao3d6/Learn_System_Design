@@ -31,6 +31,7 @@ Read engineering case studies, trace requests through real systems and practice 
 | 021 | 2026-12-19 | [PostgreSQL — Deadlocks and transaction coordination](system-design/day-021-postgresql-deadlocks/) | Fresh replacement lesson |
 | 022 | 2026-12-20 | [OpenAI — WAL and cascading replication](system-design/day-022-openai-replication/) | New lesson + study/Instagram assets |
 | 023 | 2026-12-21 | [OpenAI — Failover, fencing and recovery](system-design/day-023-openai-failover/) | Recovery edition + study/Instagram assets |
+| 024 | 2026-12-22 | [OpenAI — Backpressure, retry storms and load shedding](system-design/day-024-openai-backpressure/) | Markdown lesson and drafts |
 
 ## Archive notes
 
