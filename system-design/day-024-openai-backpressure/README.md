@@ -171,3 +171,11 @@ Prediction: Capacity 800/s, demand 840/s. Answer: backlog grows by 40/s without 
 
 Accuracy: numerical examples are fictional; rate limiting and concurrency control differ. A timeout is not proof of rollback. Next episode: safe schema changes and backfills.
 
+## Downloadable files (Day 024)
+
+- [Study PDF](Day_024_OpenAI_PostgreSQL_Backpressure.pdf) — complete archived study lesson, diagrams, exercises and answers.
+- [Instagram drafts PDF](instagram/Instagram_Drafts_Day_024.pdf) — review copy, reel and Stories.
+- [Editable Instagram carousel PPTX](instagram/Instagram_Carousel.pptx) — nine portrait slides for Canva import.
+- [Instagram carousel PNG ZIP](instagram/Instagram_Carousel.zip) — nine matching 1080 × 1350 images.
+
+Generated on 2026-12-23 from the archived Day 024 Markdown. The carousel uses the recurring original Arjun–Krishna series art; all scenarios and rates are illustrative. Drafts only; no social publication.

@@ -62,3 +62,11 @@ Quiz: Which caps in-flight work? A rate limit / A concurrency limit. Answer: con
 Prediction: Capacity 800/s, demand 840/s. Answer: backlog grows by 40/s without shedding.
 
 Accuracy: numerical examples are fictional; rate limiting and concurrency control differ. A timeout is not proof of rollback. Next episode: safe schema changes and backfills.
+
+## Downloadable files
+
+- [Drafts PDF](Instagram_Drafts_Day_024.pdf)
+- [Editable carousel](Instagram_Carousel.pptx)
+- [Nine matching PNGs](Instagram_Carousel.zip)
+
+The export refines several highlights, the eligibility wording and diagrams for clarity while preserving the original story. See the drafts PDF for the final copy.

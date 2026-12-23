@@ -31,7 +31,7 @@ Read engineering case studies, trace requests through real systems and practice 
 | 021 | 2026-12-19 | [PostgreSQL — Deadlocks and transaction coordination](system-design/day-021-postgresql-deadlocks/) | Fresh replacement lesson |
 | 022 | 2026-12-20 | [OpenAI — WAL and cascading replication](system-design/day-022-openai-replication/) | New lesson + study/Instagram assets |
 | 023 | 2026-12-21 | [OpenAI — Failover, fencing and recovery](system-design/day-023-openai-failover/) | Recovery edition + study/Instagram assets |
-| 024 | 2026-12-22 | [OpenAI — Backpressure, retry storms and load shedding](system-design/day-024-openai-backpressure/) | Markdown lesson and drafts |
+| 024 | 2026-12-22 | [OpenAI — Backpressure, retry storms and load shedding](system-design/day-024-openai-backpressure/) | Study PDF + Markdown + Instagram assets |
 
 ## Archive notes
 
@@ -46,3 +46,8 @@ Fresh replacements created on 2026-12-19 with user approval. The original Days 0
 ## Day 023 recovery
 
 Scheduled response available only in truncated form; the recovery edition is newly completed from the original source and the accessible opening. Day 022 and 023 study PDFs, editable carousels, PNG ZIPs, Instagram draft PDFs, reel scripts and Stories are archived. Day 022 retains its original committed lesson; the accompanying assets were generated later.
+
+
+## Day 024 assets
+
+[Day 024 — Backpressure, retry storms and load shedding](system-design/day-024-openai-backpressure/) includes the complete archived lesson and newly generated study PDF, draft PDF, editable nine-slide Arjun–Krishna carousel and matching PNG ZIP. Assets created 2026-12-23. No social publication.
