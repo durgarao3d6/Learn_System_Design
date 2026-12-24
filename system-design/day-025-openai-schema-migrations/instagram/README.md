@@ -108,3 +108,10 @@ Prediction: Backfill 100 million rows at 1,000 rows/s, paused half the time. Ans
 ## Accuracy and next episode
 
 This is a fictional scenario, not an OpenAI incident. Metadata-only operations may still take locks. Concurrent index builds consume resources. A fallback read alone does not reconcile old writers. The source does not disclose OpenAI's timeout mechanism or backfill rates. Next: database observability.
+
+
+## Downloadable drafts (not published)
+
+- [Instagram_Drafts_Day_025.pdf](Instagram_Drafts_Day_025.pdf)
+- [Instagram_Carousel.pptx](Instagram_Carousel.pptx)
+- [Instagram_Carousel.zip](Instagram_Carousel.zip)
